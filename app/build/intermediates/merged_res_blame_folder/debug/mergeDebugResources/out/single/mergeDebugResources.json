@@ -1,0 +1,154 @@
+[
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_category.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_category.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/menu_menu_main.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/menu/menu_main.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_wallet.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_wallet.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_bg_type_badge.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/bg_type_badge.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_bg_icon_gradient.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/bg_icon_gradient.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_bills.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_bills.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_gradient_card_balance.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/gradient_card_balance.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/menu_menu_bottom_nav.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/menu/menu_bottom_nav.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_bg_card_expense.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/bg_card_expense.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/layout_activity_stats.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/layout/activity_stats.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_chart.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_chart.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_entertainment.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_entertainment.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_bg_icon_circle.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/bg_icon_circle.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_launcher_round.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/layout_activity_activities_log.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/layout/activity_activities_log.xml"
+    },
+    {
+        "merged": "com.example.myfinance.app-debug-35:/layout_activity_add_expense.xml.flat",
+        "source": "com.example.myfinance.app-main-37:/layout/activity_add_expense.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_home.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_food.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_food.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_launcher.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/layout_activity_settings.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/layout_item_expense.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/layout/item_expense.xml"
+    },
+    {
+        "merged": "com.example.myfinance.app-debug-35:/layout_activity_main.xml.flat",
+        "source": "com.example.myfinance.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_bg_fab_gradient.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/bg_fab_gradient.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_health.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_health.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/xml_backup_rules.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/xml_data_extraction_rules.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_money.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_money.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_bg_card_glass.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/bg_card_glass.xml"
+    },
+    {
+        "merged": "com.example.myfinance.app-debug-35:/layout_item_expense.xml.flat",
+        "source": "com.example.myfinance.app-main-37:/layout/item_expense.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_list.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_list.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/layout_activity_main.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.myfinance.app-debug-35:/layout_activity_stats.xml.flat",
+        "source": "com.example.myfinance.app-main-37:/layout/activity_stats.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_shopping.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_shopping.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/layout_activity_add_expense.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/layout/activity_add_expense.xml"
+    },
+    {
+        "merged": "com.example.myfinance.app-debug-35:/layout_activity_settings.xml.flat",
+        "source": "com.example.myfinance.app-main-37:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_bg_card_income.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/bg_card_income.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_transport.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_transport.xml"
+    },
+    {
+        "merged": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-debug-35:/drawable_ic_person.xml.flat",
+        "source": "/Users/lahiruharshana/.gradle/daemon/8.13/com.example.myfinance.app-main-37:/drawable/ic_person.xml"
+    }
+]

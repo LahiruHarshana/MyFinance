@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable ic_launcher
+drawable ic_launcher_round
+id button_add_expense
+id button_delete
+id button_save
+id card_view_balance
+id edit_text_amount
+id edit_text_note
+id label_recent_transactions
+id recycler_view
+id spinner_category
+id text_view_amount
+id text_view_category
+id text_view_date
+id text_view_note
+id text_view_total_expense
+layout activity_add_expense
+layout activity_main
+layout item_expense
+string app_name
+style Theme.MyFinance
+xml backup_rules
+xml data_extraction_rules

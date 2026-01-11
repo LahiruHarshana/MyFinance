@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PRO THEME: Dark Mode Color Palette -->
+    
+    <!-- Primary Dark Backgrounds -->
+    <color name="dark_background">#0D1117</color>
+    <color name="dark_surface">#161B22</color>
+    <color name="dark_card">#21262D</color>
+    <color name="dark_card_elevated">#2D333B</color>
+    
+    <!-- Accent Colors - Vibrant for Dark Mode -->
+    <color name="accent_primary">#7C3AED</color>
+    <color name="accent_secondary">#06B6D4</color>
+    <color name="accent_gradient_start">#8B5CF6</color>
+    <color name="accent_gradient_end">#06B6D4</color>
+    
+    <!-- Transaction Colors - Neon style -->
+    <color name="income_green">#10B981</color>
+    <color name="expense_red">#EF4444</color>
+    <color name="income_green_soft">#064E3B</color>
+    <color name="expense_red_soft">#7F1D1D</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#F0F6FC</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="text_muted">#6E7681</color>
+    
+    <!-- Chart Colors - Vibrant for Dark Mode -->
+    <color name="chart_1">#8B5CF6</color>
+    <color name="chart_2">#06B6D4</color>
+    <color name="chart_3">#F59E0B</color>
+    <color name="chart_4">#10B981</color>
+    <color name="chart_5">#EC4899</color>
+    <color name="chart_6">#3B82F6</color>
+    <color name="chart_7">#EF4444</color>
+    
+    <!-- Legacy colors for compatibility -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#7C3AED</color>
+    <color name="purple_700">#6D28D9</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="balance_blue">#3B82F6</color>
+    <color name="card_income_bg">#064E3B</color>
+    <color name="card_expense_bg">#7F1D1D</color>
+    <color name="card_balance_bg">#1E3A5F</color>
+    <color name="text_secondary_old">#757575</color>
+    <color name="background_light">#0D1117</color>
+</resources>
+
